@@ -642,9 +642,9 @@ var d = new Date();
 var key = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate() + "|" + codeKey;
 var h = hashStr(key);
 var yi1 = YI_POOL[h % YI_POOL.length];
-var yi2 = YI_POOL[(h >> 3) % YI_POOL.length];
+var yi2 = YI_POOL[(h >>> 3) % YI_POOL.length];
 if (yi2 === yi1) yi2 = YI_POOL[(h + 5) % YI_POOL.length];
-var ji = JI_POOL[(h >> 5) % JI_POOL.length];
+var ji = JI_POOL[(h >>> 5) % JI_POOL.length];
 return { yi: [yi1, yi2], ji: ji};
 }
 
