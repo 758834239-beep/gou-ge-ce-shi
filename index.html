@@ -212,36 +212,7 @@ background: #2e2118; color: #fff7ea; font-size: 14px; padding: 11px 18px; border
 opacity: 0; pointer-events: none; transition: all.25s ease; z-index: 50; max-width: 86vw; text-align: center;
 }
 .toast.on { opacity: 1; transform: translateX(-50%);}
-/* ---------- Seller pack (成人教育版上架包) ---------- */
-.pack-head h2 { font-size: 26px; margin: 2px 0 6px;}
-.pack-head p { color: var(--ink-soft); font-size: 13.5px; line-height: 1.7; margin: 0;}
-.pack-sec { margin-top: 16px;}
-.pack-sec h3 { margin: 0 0 4px; font-size: 17px;}
-.pack-sec.pack-note { font-size: 12.5px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 10px;}
-.kv { width: 100%; border-collapse: collapse; font-size: 14px;}
-.kv th,.kv td { text-align: left; padding: 8px 6px; border-bottom: 1.5px dashed var(--line); vertical-align: top; line-height: 1.6;}
-.kv th { width: 86px; color: var(--ink-soft); font-weight: 700; white-space: nowrap;}
-.kv tr:last-child th,.kv tr:last-child td { border-bottom: none;}
-.pack-pre {
-white-space: pre-wrap; word-break: break-word; font-size: 14px; line-height: 1.75;
-background: var(--bg); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 10px;
-}
-.pack-line {
-font-size: 15.5px; font-weight: 700; line-height: 1.6;
-background: var(--bg); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 10px;
-}
-.pack-copy { min-height: 40px; font-size: 13.5px; padding: 8px 14px; width: auto; display: inline-block; margin: 0 0 12px;}
-.img-plan { margin: 0; padding: 0; list-style: none;}
-.img-plan li { border-top: 1.5px dashed var(--line); padding: 10px 0;}
-.img-plan li:first-child { border-top: none; padding-top: 2px;}
-.img-plan b { font-size: 14.5px;}
-.img-plan.on-img { display: block; font-size: 14px; margin-top: 3px; line-height: 1.6;}
-.img-plan.how-img { display: block; font-size: 12.5px; color: var(--ink-soft); margin-top: 2px; line-height: 1.6;}
-.check-list { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.7;}
-.check-list li { padding: 7px 0 7px 26px; position: relative; border-top: 1.5px dashed var(--line);}
-.check-list li:first-child { border-top: none;}
-.check-list li::before { content: "✓"; position: absolute; left: 2px; top: 7px; color: var(--teal); font-weight: 800;}
-.pack-entry { display: block; margin: 14px auto 0; background: none; border: none; color: var(--ink-soft); font-size: 13px; cursor: pointer; text-decoration: underline; padding: 10px;}
+
 
 </style>
 </head>
@@ -273,7 +244,7 @@ background: var(--bg); border: 1.5px solid var(--line); border-radius: 14px; pad
 </ol>
 </div>
 <p class="foot-note">Pawtime 宠物用品 · 狗格测试<br />本测试仅供娱乐，结果不构成任何养宠建议</p>
-<button class="pack-entry" id="btn-pack" type="button">卖家上架包（成人教育版）→</button>
+
 </section>
 
 <!-- ===== Screen 2: Quiz ===== -->
@@ -334,112 +305,7 @@ background: var(--bg); border: 1.5px solid var(--line); border-radius: 14px; pad
 </div>
 </section>
 
-<!-- ===== Screen 5: Seller pack · 成人教育版上架包 ===== -->
-<section class="screen" id="scr-pack">
-<button class="q-back" id="btn-pack-back" type="button">← 返回测试首页</button>
-<div class="pack-head">
-<h2 class="display">成人教育版上架包</h2>
-<p>千帆上架时照着这一页逐项填、逐段复制即可。类目审核通过后再提交商品；下面所有文案已按「宠物行为观察 / 养宠兴趣」口径写，不承诺课程与培训效果。</p>
-</div>
 
-<div class="card pack-sec">
-<h3 class="display">基本信息（照填）</h3>
-<table class="kv">
-<tr><th>类目</th><td>成人教育 › 常识兴趣 › 其他兴趣（已提报 · 受理中，审核通过后选用）</td></tr>
-<tr><th>售价</th><td>¥0.99</td></tr>
-<tr><th>规格</th><td>单次测评 · 打开链接直接测</td></tr>
-<tr><th>库存</th><td>线上交付 · 无实物库存，按后台要求填写</td></tr>
-<tr><th>发货</th><td>线上交付 · 无物流：付款后通过客服消息只发送测试链接</td></tr>
-<tr><th>测试链接</th><td>https://758834239-beep.github.io/gou-ge-ce-shi/</td></tr>
-</table>
-</div>
-
-<div class="card pack-sec">
-<h3 class="display">商品标题</h3>
-<p class="pack-note">主推版直接复制；备选版在主推被驳回或想换词时用。导购短标题两个版本通用。</p>
-<p class="pack-note" style="margin-bottom:6px">主推</p>
-<p class="pack-line" id="pk-title-a">狗狗性格趣味测评在线版｜16型狗格 读懂狗狗的小心思</p>
-<button class="btn ghost pack-copy" type="button" data-t="pk-title-a">复制主推标题</button>
-<p class="pack-note" style="margin-bottom:6px">备选</p>
-<p class="pack-line" id="pk-title-b">宠物行为观察小技能｜狗狗性格测试 生成专属性格档案海报</p>
-<button class="btn ghost pack-copy" type="button" data-t="pk-title-b">复制备选标题</button>
-<p class="pack-note" style="margin-bottom:6px">导购短标题</p>
-<p class="pack-line" id="pk-title-c">狗格测试 · 狗狗性格测评</p>
-<button class="btn ghost pack-copy" type="button" data-t="pk-title-c">复制短标题</button>
-</div>
-
-<div class="card pack-sec">
-<h3 class="display">主图组（5 张 · 3:4 · 1080×1440）</h3>
-<p class="pack-note">按下面顺序做图，图上大字照抄；素材用本页首页的招手小白狗原图和实测生成的结果海报截图，不用另找图。</p>
-<ul class="img-plan">
-<li><b>图 1 · 封面</b><span class="on-img">大字：「你家狗是哪种狗格？」小字：「16 道题 · 测出狗狗的性格档案」</span><span class="how-img">画面：招手小白狗居中，黄底，与结果海报同一套配色。</span></li>
-<li><b>图 2 · 玩法</b><span class="on-img">大字：「16 道趣味题」小字：「按它平时的样子选，2 分钟出结果」</span><span class="how-img">画面：直接打开链接实测，截一张答题页放进手机框。</span></li>
-<li><b>图 3 · 图鉴</b><span class="on-img">大字：「16 种狗格全图鉴」小字：「还有一只隐藏款，等你解锁」</span><span class="how-img">画面：16 型名称排版（快乐小太阳 / 热心小队长 / 高冷哲学家……），隐藏款只写「??? 干饭哲学家」吊胃口。</span></li>
-<li><b>图 4 · 结果样例</b><span class="on-img">大字：「专属性格档案海报」小字：「长按保存 · 晒给朋友看」</span><span class="how-img">画面：实测生成的海报整张展示，狗名打码或用示例名。</span></li>
-<li><b>图 5 · 交付说明</b><span class="on-img">大字：「拍下 → 客服发链接 → 答题看结果」小字：「线上交付 · 无需等快递 · 打开链接直接测」</span><span class="how-img">画面：三步流程横排，图标用爪印 / 链接 / 海报示意即可。</span></li>
-</ul>
-</div>
-
-<div class="card pack-sec">
-<h3 class="display">详情页文案（整段复制）</h3>
-<p class="pack-note">粘贴到商品详情；分段与符号原样保留，末尾的娱乐说明不要删。</p>
-<div class="pack-pre" id="pk-detail">你家狗，到底是哪种「狗格」？
-16 道小题，按它平时的真实样子选，测出它的专属性格档案：是快乐小太阳、热心小队长，还是高冷哲学家？
-
-
-· 16 型狗格结果 + 专属「狗狗性格档案」海报（可长按保存、分享给朋友）
-· 四维性格倾向、最佳拍档、欢喜冤家、今日狗运
-· 彩蛋：干饭选项选得够多，有机会解锁隐藏款「干饭哲学家」
-
-
-1. 拍下后，在客服消息里查收测试链接
-2. 打开链接，填狗狗名字，点「开始测试」开始答题（约 2 分钟）
-3. 答完立即生成结果海报，长按图片即可保存到相册
-
-
-· 本商品为线上互动趣味测评，通过客服消息交付链接，无实物发货
-· 结果保存在打开的设备浏览器里，换设备或清缓存可能看不到之前的结果
-· 想测第二只狗，点结果页的「再测一只」即可重新测
-· 测评结果仅供娱乐，不构成宠物行为或饲养方面的专业建议</div>
-<button class="btn ghost pack-copy" type="button" data-t="pk-detail">复制详情文案</button>
-</div>
-
-<div class="card pack-sec">
-<h3 class="display">发货话术（客服发送）</h3>
-<p class="pack-note">买家付款后直接发送下面这段即可：只发链接、不用逐单发码，所有买家同一条消息，可直接配自动回复。</p>
-<div class="pack-pre" id="pk-ship">亲，久等啦 🐾 你的狗格测试已经备好：
-打开链接：https://758834239-beep.github.io/gou-ge-ce-shi/
-填狗狗的名字，点「开始测试」，答完 16 道题，就能看到它的专属性格档案海报啦，长按图片可以保存到相册。
-小提醒：答题时按它平时的真实样子选，越像它、结果越对味。结果会保存在这台设备的浏览器里，换设备或清缓存可能看不到之前的结果。测完把海报晒出来，一起看看你家狗是哪种狗格～</div>
-<button class="btn ghost pack-copy" type="button" data-t="pk-ship">复制发货话术</button>
-</div>
-
-<div class="card pack-sec">
-<h3 class="display">售后答疑话术</h3>
-<p class="pack-note" style="margin-bottom:6px">买家说链接打不开时发：</p>
-<div class="pack-pre" id="pk-faq1">亲，先别急，换个网络再打开一次试试；还不行用备用链接：https://current-impala-d2g6oi4f78629f19f-1322494849.tcloudbaseapp.com/ 内容一样，照样能测～</div>
-<button class="btn ghost pack-copy" type="button" data-t="pk-faq1">复制这条</button>
-<p class="pack-note" style="margin-bottom:6px">买家说结果不见了时发：</p>
-<div class="pack-pre" id="pk-faq2">亲，结果保存在打开链接的那台设备的浏览器里，换设备、换浏览器或清了缓存，就看不到之前的结果啦；先用原来的设备和浏览器重新打开链接看看，还不行就点结果页的「再测一只」重新测一次～</div>
-<button class="btn ghost pack-copy" type="button" data-t="pk-faq2">复制这条</button>
-<p class="pack-note" style="margin-bottom:6px">买家想再测一只时发：</p>
-<div class="pack-pre" id="pk-faq3">直接点结果页下方的「再测一只」，填上第二只狗狗的名字就能重新测啦～</div>
-<button class="btn ghost pack-copy" type="button" data-t="pk-faq3">复制这条</button>
-</div>
-
-<div class="card pack-sec">
-<h3 class="display">上架检查单</h3>
-<ul class="check-list">
-<li>类目审核通过后，再新建商品并选用该类目，别提前提交</li>
-<li>发货方式选线上交付 / 无需物流，发货内容用上面的话术</li>
-<li>库存按计划填写即可，线上交付不备码、不逐单发码</li>
-<li>主图与详情按本包原样上传，详情末尾的「仅供娱乐」说明保留</li>
-<li>商品属性按后台实际选项如实填，不写不存在的课程、课时内容</li>
-<li>上架后先自拍一单走完：收货话术、链接打开、输名字直接开测、结果页与本机保存都正常，再对外推广</li>
-</ul>
-</div>
-<p class="foot-note">Pawtime 宠物用品 · 狗格测试上架包（成人教育版）</p>
-</section>
 
 </div>
 <div class="toast" id="toast"></div>
@@ -1185,23 +1051,6 @@ lastResult = null;
 $("dog-name").value = "";
 show("scr-home");
 });
-
-/* seller pack nav + copy */
-$("btn-pack").addEventListener("click", function () { show("scr-pack");});
-$("btn-pack-back").addEventListener("click", function () { show("scr-home");});
-var packBtns = document.querySelectorAll(".pack-copy");
-for (var pi = 0; pi < packBtns.length; pi++) {
-packBtns[pi].addEventListener("click", function () {
-var el = $(this.getAttribute("data-t"));
-if (!el) return;
-var text = el.textContent.replace(/^\n+|\n+$/g, "");
-function done() { toast("已复制，去千帆后台粘贴吧");}
-function fail() { toast("自动复制没成功，长按文字手动复制");}
-if (navigator.clipboard && navigator.clipboard.writeText) {
-navigator.clipboard.writeText(text).then(done).catch(function () { legacyCopy(text)? done(): fail();});
-} else { legacyCopy(text)? done(): fail();}
-});
-}
 
 /* reopen: show the result saved on this device, if any */
 var savedResult = loadLocalResult();
